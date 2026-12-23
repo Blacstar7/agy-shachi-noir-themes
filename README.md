@@ -1,4 +1,4 @@
-# Shachi Noir Themes
+# AGY Shachi Noir Themes
 
 <p align="center">
   <strong>Six atmospheric Dark Wuxia &amp; Sumi-e native theme worlds for Google Antigravity App (<code>v2.42.0+</code>)</strong><br/>
@@ -32,18 +32,18 @@
 ### Option 1: Antigravity CLI (Recommended)
 
 ```bash
-agy plugin install https://github.com/Blacstar7/shachi-noir-themes
+agy plugin install https://github.com/Blacstar7/agy-shachi-noir-themes
 ```
 
 ### Option 2: Git Clone into Global Plugins
 
 ```bash
-git clone https://github.com/Blacstar7/shachi-noir-themes.git ~/.gemini/config/plugins/shachi-noir-themes
+git clone https://github.com/Blacstar7/agy-shachi-noir-themes.git ~/.gemini/config/plugins/agy-shachi-noir-themes
 ```
 
 ### Apply a Theme
 
-1. Open **Plugins → Shachi Noir Themes → Themes** in Antigravity Desktop and click **Apply** on any preset.
+1. Open **Plugins → AGY Shachi Noir Themes → Themes** in Antigravity Desktop and click **Apply** on any preset.
 2. Switch worlds or revert to `Default` anytime under **Settings → Appearance → Preset**.
 
 ---
@@ -109,7 +109,7 @@ Long coding sessions stay effortless thanks to a **3-layer wallpaper stack**: da
 
 ## 中文说明
 
-**Shachi Noir Themes** 是一套面向 **Google Antigravity 桌面端（`v2.42.0+`）** 的暗黑武侠 × 水墨机关风原生主题插件包，共收录 6 套独立世界观：**杀气塔、庞镇、血夜残寺、月下墨篁、心湖、丝线巨树**。
+**AGY Shachi Noir Themes** 是一套面向 **Google Antigravity 桌面端（`v2.42.0+`）** 的暗黑武侠 × 水墨机关风原生主题插件包，共收录 6 套独立世界观：**杀气塔、庞镇、血夜残寺、月下墨篁、心湖、丝线巨树**。
 
 - **零侵入原生插件**：不修改客户端核心文件、不走 CDP/DOM 注入，版本升级无兼容负担。
 - **全套 `1600×900` 循环动态 `.webp`**：每套主题内置 40 帧无缝慢速循环动效（飘雪、炉火呼吸、夜雨灯河、孤灯飘枫、深谷萤火、湖面碎光、镜湖银丝）。
@@ -119,10 +119,10 @@ Long coding sessions stay effortless thanks to a **3-layer wallpaper stack**: da
 ### 快速安装
 
 ```bash
-git clone https://github.com/Blacstar7/shachi-noir-themes.git ~/.gemini/config/plugins/shachi-noir-themes
+git clone https://github.com/Blacstar7/agy-shachi-noir-themes.git ~/.gemini/config/plugins/agy-shachi-noir-themes
 ```
 
-安装后在 Antigravity 中进入 **Plugins → Shachi Noir Themes → Themes** 点击对应卡片的 **Apply**，或随时在 **Settings → Appearance → Preset** 切换。
+安装后在 Antigravity 中进入 **Plugins → AGY Shachi Noir Themes → Themes** 点击对应卡片的 **Apply**，或随时在 **Settings → Appearance → Preset** 切换。
 
 ---
 
