@@ -1,0 +1,25 @@
+{
+  "name": "shachi-noir-themes",
+  "displayName": "Shachi Noir Themes",
+  "description": "Six native dark Antigravity themes inspired by dark wuxia, sumi-e ink wash, and industrial mountain fortresses. Includes 1600×900 animated WebP Home wallpapers, crisp darkened Chat side-flank backdrops, and feathered-ink chatColumn SVGs. Unofficial fan tribute.",
+  "version": "1.3.0",
+  "logo": "assets/logo.svg",
+  "license": "MIT",
+  "author": {
+    "name": "Blackstar",
+    "url": "https://github.com/Blacstar7"
+  },
+  "homepage": "https://github.com/Blacstar7/shachi-noir-themes",
+  "repository": "https://github.com/Blacstar7/shachi-noir-themes",
+  "keywords": [
+    "antigravity-theme",
+    "dark-wuxia",
+    "sumi-e",
+    "animated-webp",
+    "wcag-aa"
+  ],
+  "suggestedPrompts": [
+    "打开 Shachi Noir Themes 切换庞镇、杀气塔或心湖主题",
+    "微调某一套主题的羽化墨纱浓度或配色"
+  ]
+}

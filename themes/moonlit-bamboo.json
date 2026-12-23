@@ -1,0 +1,50 @@
+{
+  "id": "moonlit-bamboo",
+  "label": "月下墨篁 · Moonlit Bamboo",
+  "mode": "dark",
+  "seeds": {
+    "background": "#192222",
+    "foreground": "#ECF2F0",
+    "primary": "#8BD1AB",
+    "primaryForeground": "#0B1713",
+    "codeForeground": "#A2E6C0",
+    "sidebar": "#1B2626",
+    "card": "#233030",
+    "homeGlow": "#8BD1AB34",
+    "border": "#A8BEB924",
+    "cardBorder": "#8BD1AB36",
+    "link": "#8BC7CE",
+    "success": "#94D6A8",
+    "warning": "#E8CA88",
+    "error": "#E88E8E",
+    "sidebarStrong": "#0E1414",
+    "cardStrong": "#2A3838",
+    "borderStrong": "#A8BEB93E",
+    "cardBorderStrong": "#8BD1AB54"
+  },
+  "syntax": {
+    "comment": "#93A9A7",
+    "punctuation": "#B0C4C1",
+    "property": "#A8DEC0",
+    "deleted": "#E88E8E",
+    "inserted": "#94D6A8",
+    "tag": "#8BD1AB",
+    "constant": "#C2C4E8",
+    "number": "#E8CA88",
+    "string": "#CBE2A6",
+    "attrName": "#E8CA88",
+    "builtin": "#8BC7CE",
+    "operator": "#B0C4C1",
+    "variable": "#ECF2F0",
+    "attrValue": "#CBE2A6",
+    "keyword": "#A6DAC0",
+    "function": "#8BC7CE",
+    "className": "#A2E6C0",
+    "regex": "#8BD1AB"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/moonlit-bamboo-home.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/moonlit-bamboo-chat.webp", "rendering": "auto", "opacity": 0.72 },
+    "chatColumn": { "src": "assets/moonlit-bamboo-column.svg", "rendering": "auto", "opacity": 0.94 }
+  }
+}

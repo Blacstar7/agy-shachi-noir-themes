@@ -1,0 +1,50 @@
+{
+  "id": "pangzhen",
+  "label": "庞镇 · Pangzhen",
+  "mode": "dark",
+  "seeds": {
+    "background": "#131C26",
+    "foreground": "#ECF1F7",
+    "primary": "#F0AE64",
+    "primaryForeground": "#13151B",
+    "codeForeground": "#F6C88B",
+    "sidebar": "#141F2B",
+    "card": "#1D2937",
+    "homeGlow": "#F0AE6438",
+    "border": "#9AB2C824",
+    "cardBorder": "#F0AE6438",
+    "link": "#8DC5EB",
+    "success": "#83CCAA",
+    "warning": "#F2C572",
+    "error": "#F08588",
+    "sidebarStrong": "#0A1016",
+    "cardStrong": "#233142",
+    "borderStrong": "#9AB2C83E",
+    "cardBorderStrong": "#F0AE6458"
+  },
+  "syntax": {
+    "comment": "#92A3B8",
+    "punctuation": "#B2C2D6",
+    "property": "#F2BE99",
+    "deleted": "#F08588",
+    "inserted": "#83CCAA",
+    "tag": "#F0AE64",
+    "constant": "#C2B0F0",
+    "number": "#F2C572",
+    "string": "#98D4B8",
+    "attrName": "#F2C572",
+    "builtin": "#8DC5EB",
+    "operator": "#B2C2D6",
+    "variable": "#ECF1F7",
+    "attrValue": "#98D4B8",
+    "keyword": "#F09B94",
+    "function": "#8DC5EB",
+    "className": "#F6C88B",
+    "regex": "#F0AE64"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/pangzhen-home.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/pangzhen-chat.webp", "rendering": "auto", "opacity": 0.72 },
+    "chatColumn": { "src": "assets/pangzhen-column.svg", "rendering": "auto", "opacity": 0.94 }
+  }
+}

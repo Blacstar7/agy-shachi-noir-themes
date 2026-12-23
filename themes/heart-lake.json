@@ -1,0 +1,50 @@
+{
+  "id": "heart-lake",
+  "label": "心湖 · Heart Lake",
+  "mode": "dark",
+  "seeds": {
+    "background": "#221914",
+    "foreground": "#F4EDE7",
+    "primary": "#EAA66E",
+    "primaryForeground": "#19100A",
+    "codeForeground": "#F6C89A",
+    "sidebar": "#281D17",
+    "card": "#31241C",
+    "homeGlow": "#EAA66E3E",
+    "border": "#D8BEA826",
+    "cardBorder": "#EAA66E38",
+    "link": "#E2A4AC",
+    "success": "#96CBA6",
+    "warning": "#F2C67C",
+    "error": "#EC8484",
+    "sidebarStrong": "#1B130F",
+    "cardStrong": "#3A2B22",
+    "borderStrong": "#D8BEA840",
+    "cardBorderStrong": "#EAA66E58"
+  },
+  "syntax": {
+    "comment": "#B09F95",
+    "punctuation": "#C8BAB0",
+    "property": "#EEB294",
+    "deleted": "#EC8484",
+    "inserted": "#96CBA6",
+    "tag": "#E8A46C",
+    "constant": "#D4B4E8",
+    "number": "#F2C67C",
+    "string": "#A8D0B2",
+    "attrName": "#F2C67C",
+    "builtin": "#9AC2DC",
+    "operator": "#C8BAB0",
+    "variable": "#F3ECE6",
+    "attrValue": "#A8D0B2",
+    "keyword": "#DEA0A8",
+    "function": "#9AC2DC",
+    "className": "#F5C698",
+    "regex": "#E8A46C"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/heart-lake-home.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/heart-lake-chat.webp", "rendering": "auto", "opacity": 0.74 },
+    "chatColumn": { "src": "assets/heart-lake-column.svg", "rendering": "auto", "opacity": 0.94 }
+  }
+}

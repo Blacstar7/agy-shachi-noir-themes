@@ -1,0 +1,50 @@
+{
+  "id": "shachi-tower",
+  "label": "杀气塔 · Shachi Tower",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1B1E23",
+    "foreground": "#ECEFF3",
+    "primary": "#E08C5A",
+    "primaryForeground": "#150C07",
+    "codeForeground": "#F2B98C",
+    "sidebar": "#1F2329",
+    "card": "#262B32",
+    "homeGlow": "#E08C5A3D",
+    "border": "#B8C2CC22",
+    "cardBorder": "#E08C5A38",
+    "link": "#92C2E0",
+    "success": "#87C9A1",
+    "warning": "#ECC274",
+    "error": "#EC857E",
+    "sidebarStrong": "#101215",
+    "cardStrong": "#2C313A",
+    "borderStrong": "#B8C2CC3C",
+    "cardBorderStrong": "#E08C5A58"
+  },
+  "syntax": {
+    "comment": "#97A4B1",
+    "punctuation": "#B6C0CA",
+    "property": "#ECB493",
+    "deleted": "#EC857E",
+    "inserted": "#87C9A1",
+    "tag": "#E59566",
+    "constant": "#B5C7EA",
+    "number": "#ECC274",
+    "string": "#9FD4B3",
+    "attrName": "#ECC274",
+    "builtin": "#92C2E0",
+    "operator": "#B6C0CA",
+    "variable": "#ECEFF3",
+    "attrValue": "#9FD4B3",
+    "keyword": "#EB9678",
+    "function": "#92C2E0",
+    "className": "#F2B98C",
+    "regex": "#E59566"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/shachi-tower-home.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/shachi-tower-chat.webp", "rendering": "auto", "opacity": 0.72 },
+    "chatColumn": { "src": "assets/shachi-tower-column.svg", "rendering": "auto", "opacity": 0.94 }
+  }
+}

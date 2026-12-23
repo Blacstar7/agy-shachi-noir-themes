@@ -1,0 +1,50 @@
+{
+  "id": "ruined-shrine",
+  "label": "血夜残寺 · Ruined Shrine",
+  "mode": "dark",
+  "seeds": {
+    "background": "#15191F",
+    "foreground": "#EDF0F3",
+    "primary": "#DC6E6E",
+    "primaryForeground": "#160B0C",
+    "codeForeground": "#F49D9D",
+    "sidebar": "#161B21",
+    "card": "#1F262E",
+    "homeGlow": "#DC6E6E36",
+    "border": "#9CAAB824",
+    "cardBorder": "#DC6E6E38",
+    "link": "#96BCD6",
+    "success": "#88C8AA",
+    "warning": "#EAB97A",
+    "error": "#F48288",
+    "sidebarStrong": "#0B0D10",
+    "cardStrong": "#262D37",
+    "borderStrong": "#9CAAB83E",
+    "cardBorderStrong": "#DC6E6E58"
+  },
+  "syntax": {
+    "comment": "#95A2B0",
+    "punctuation": "#B6C0CA",
+    "property": "#EDA2A4",
+    "deleted": "#F48288",
+    "inserted": "#88C8AA",
+    "tag": "#E28080",
+    "constant": "#C2B2E8",
+    "number": "#EAB97A",
+    "string": "#9FD0B9",
+    "attrName": "#EAB97A",
+    "builtin": "#96BCD6",
+    "operator": "#B6C0CA",
+    "variable": "#EDF0F3",
+    "attrValue": "#9FD0B9",
+    "keyword": "#EB8C94",
+    "function": "#96BCD6",
+    "className": "#F49D9D",
+    "regex": "#E28080"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/ruined-shrine-home.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/ruined-shrine-chat.webp", "rendering": "auto", "opacity": 0.72 },
+    "chatColumn": { "src": "assets/ruined-shrine-column.svg", "rendering": "auto", "opacity": 0.94 }
+  }
+}

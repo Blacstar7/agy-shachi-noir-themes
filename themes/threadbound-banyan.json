@@ -1,0 +1,50 @@
+{
+  "id": "threadbound-banyan",
+  "label": "丝线巨树 · Threadbound Banyan",
+  "mode": "dark",
+  "seeds": {
+    "background": "#212A2C",
+    "foreground": "#ECEFF0",
+    "primary": "#76CAD4",
+    "primaryForeground": "#0B1618",
+    "codeForeground": "#98E3EC",
+    "sidebar": "#232D30",
+    "card": "#2C383B",
+    "homeGlow": "#76CAD434",
+    "border": "#B4C4C726",
+    "cardBorder": "#76CAD438",
+    "link": "#E5C07E",
+    "success": "#94CEA8",
+    "warning": "#E8C784",
+    "error": "#E8928E",
+    "sidebarStrong": "#141A1C",
+    "cardStrong": "#334145",
+    "borderStrong": "#B4C4C742",
+    "cardBorderStrong": "#76CAD458"
+  },
+  "syntax": {
+    "comment": "#9CB1B5",
+    "punctuation": "#B8C7CA",
+    "property": "#A0DCE4",
+    "deleted": "#E8928E",
+    "inserted": "#94CEA8",
+    "tag": "#76CAD4",
+    "constant": "#D4C2F0",
+    "number": "#E8A68C",
+    "string": "#E5C07E",
+    "attrName": "#E8C784",
+    "builtin": "#A6C5EE",
+    "operator": "#B8C7CA",
+    "variable": "#ECEFF0",
+    "attrValue": "#E5C07E",
+    "keyword": "#8CD6E0",
+    "function": "#A6C5EE",
+    "className": "#98E3EC",
+    "regex": "#E8A68C"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/threadbound-banyan-home.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/threadbound-banyan-chat.webp", "rendering": "auto", "opacity": 0.72 },
+    "chatColumn": { "src": "assets/threadbound-banyan-column.svg", "rendering": "auto", "opacity": 0.94 }
+  }
+}
