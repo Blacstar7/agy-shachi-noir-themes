@@ -1,0 +1,50 @@
+{
+  "id": "violet-pavilion",
+  "label": "紫藤云廊 · Violet Cloister",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1D1826",
+    "foreground": "#F1EDF7",
+    "primary": "#CE9EF6",
+    "primaryForeground": "#180E24",
+    "codeForeground": "#C992FF",
+    "sidebar": "#221C2C",
+    "card": "#2B2437",
+    "homeGlow": "#CE9EF63D",
+    "border": "#CE9EF624",
+    "cardBorder": "#CE9EF638",
+    "link": "#ECC182",
+    "success": "#86D0AA",
+    "warning": "#EFC47A",
+    "error": "#F08596",
+    "sidebarStrong": "#130F1A",
+    "cardStrong": "#332B42",
+    "borderStrong": "#CE9EF640",
+    "cardBorderStrong": "#CE9EF658"
+  },
+  "syntax": {
+    "comment": "#A494BC",
+    "punctuation": "#C2B6D6",
+    "property": "#DEC0FA",
+    "deleted": "#F08596",
+    "inserted": "#86D0AA",
+    "tag": "#E5A0C9",
+    "constant": "#9AC2F5",
+    "number": "#EFC47A",
+    "string": "#9FD9B8",
+    "attrName": "#ECC182",
+    "builtin": "#9AC2F5",
+    "operator": "#C2B6D6",
+    "variable": "#F1EDF7",
+    "attrValue": "#9FD9B8",
+    "keyword": "#C992FF",
+    "function": "#ECC182",
+    "className": "#DEC0FA",
+    "regex": "#E5A0C9"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/violet-pavilion-home.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/violet-pavilion-chat.webp", "rendering": "auto", "opacity": 0.72 },
+    "chatColumn": { "src": "assets/violet-pavilion-column.svg", "rendering": "auto", "opacity": 0.94 }
+  }
+}

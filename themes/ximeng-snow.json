@@ -1,0 +1,50 @@
+{
+  "id": "ximeng-snow",
+  "label": "戏梦山庄 · Ximeng Snow",
+  "mode": "light",
+  "seeds": {
+    "background": "#E8EDF2",
+    "foreground": "#1C232B",
+    "primary": "#A62933",
+    "primaryForeground": "#FDF9F9",
+    "codeForeground": "#96232D",
+    "sidebar": "#DDE4EC",
+    "card": "#F5F8FB",
+    "homeGlow": "#A6293326",
+    "border": "#1C232B20",
+    "cardBorder": "#A6293334",
+    "link": "#225A80",
+    "success": "#1F6A4C",
+    "warning": "#8C560D",
+    "error": "#AE2634",
+    "sidebarStrong": "#D4DCE6",
+    "cardStrong": "#FFFFFF",
+    "borderStrong": "#1C232B3A",
+    "cardBorderStrong": "#A6293356"
+  },
+  "syntax": {
+    "comment": "#53606D",
+    "punctuation": "#4B5866",
+    "property": "#7B3A4E",
+    "deleted": "#AE2634",
+    "inserted": "#1F6A4C",
+    "tag": "#9E2A35",
+    "constant": "#663982",
+    "number": "#8C560D",
+    "string": "#1F6A4C",
+    "attrName": "#8C560D",
+    "builtin": "#225A80",
+    "operator": "#4B5866",
+    "variable": "#1C232B",
+    "attrValue": "#1F6A4C",
+    "keyword": "#96232D",
+    "function": "#225A80",
+    "className": "#663982",
+    "regex": "#A62933"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/ximeng-snow-home.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/ximeng-snow-chat.webp", "rendering": "auto", "opacity": 0.64 },
+    "chatColumn": { "src": "assets/ximeng-snow-column.svg", "rendering": "auto", "opacity": 0.96 }
+  }
+}

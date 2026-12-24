@@ -1,8 +1,8 @@
 {
   "name": "agy-shachi-noir-themes",
   "displayName": "AGY Shachi Noir Themes",
-  "description": "Six native dark Antigravity themes inspired by dark wuxia, sumi-e ink wash, and industrial mountain fortresses. Includes 1600×900 animated WebP Home wallpapers, crisp darkened Chat side-flank backdrops, and feathered-ink chatColumn SVGs. Unofficial fan tribute.",
-  "version": "1.3.0",
+  "description": "Ten native Antigravity themes (9 Dark + 1 Light) inspired by dark wuxia, sumi-e ink wash, subterranean blade foundries, and snowy mountain manors. Includes 1600×900 animated WebP Home wallpapers, crisp Chat side-flank backdrops, and feathered chatColumn SVGs. Unofficial fan tribute.",
+  "version": "2.0.0",
   "logo": "assets/logo.svg",
   "license": "MIT",
   "author": {
@@ -16,10 +16,11 @@
     "dark-wuxia",
     "sumi-e",
     "animated-webp",
+    "light-and-dark",
     "wcag-aa"
   ],
   "suggestedPrompts": [
-    "打开 AGY Shachi Noir Themes 切换庞镇、杀气塔或心湖主题",
-    "微调某一套主题的羽化墨纱浓度或配色"
+    "打开 AGY Shachi Noir Themes 切换戏梦山庄、紫藤云廊、万刃古炉或正道大营主题",
+    "微调某一套主题的羽化墨纱/雪纱浓度或配色"
   ]
 }

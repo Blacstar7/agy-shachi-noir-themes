@@ -1,0 +1,50 @@
+{
+  "id": "mandate-camp",
+  "label": "正道大营 · Mandate Camp",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1C1D18",
+    "foreground": "#F0EFE8",
+    "primary": "#E0B458",
+    "primaryForeground": "#191408",
+    "codeForeground": "#F0C66E",
+    "sidebar": "#22241E",
+    "card": "#2B2D26",
+    "homeGlow": "#E0B4583D",
+    "border": "#DCD7BE22",
+    "cardBorder": "#E0B45838",
+    "link": "#E48D7B",
+    "success": "#92CC8F",
+    "warning": "#ECC46D",
+    "error": "#EE847C",
+    "sidebarStrong": "#131410",
+    "cardStrong": "#33362D",
+    "borderStrong": "#DCD7BE3C",
+    "cardBorderStrong": "#E0B45858"
+  },
+  "syntax": {
+    "comment": "#A1A395",
+    "punctuation": "#BFC1B3",
+    "property": "#E8C684",
+    "deleted": "#EE847C",
+    "inserted": "#92CC8F",
+    "tag": "#E48D7B",
+    "constant": "#B7C7E8",
+    "number": "#ECC46D",
+    "string": "#A4D49E",
+    "attrName": "#ECC46D",
+    "builtin": "#8EC0D6",
+    "operator": "#BFC1B3",
+    "variable": "#F0EFE8",
+    "attrValue": "#A4D49E",
+    "keyword": "#E48D7B",
+    "function": "#F0C66E",
+    "className": "#E8C684",
+    "regex": "#E0B458"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/mandate-camp-home.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/mandate-camp-chat.webp", "rendering": "auto", "opacity": 0.72 },
+    "chatColumn": { "src": "assets/mandate-camp-column.svg", "rendering": "auto", "opacity": 0.94 }
+  }
+}

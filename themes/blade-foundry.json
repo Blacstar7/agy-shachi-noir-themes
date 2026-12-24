@@ -1,0 +1,50 @@
+{
+  "id": "blade-foundry",
+  "label": "万刃古炉 · Blade Foundry",
+  "mode": "dark",
+  "seeds": {
+    "background": "#191310",
+    "foreground": "#F5EEE8",
+    "primary": "#F39D46",
+    "primaryForeground": "#1B0E05",
+    "codeForeground": "#FFB463",
+    "sidebar": "#1E1713",
+    "card": "#2A201B",
+    "homeGlow": "#F39D463D",
+    "border": "#F39D4624",
+    "cardBorder": "#F39D4638",
+    "link": "#F07B68",
+    "success": "#8FD09B",
+    "warning": "#F7C96B",
+    "error": "#F57A73",
+    "sidebarStrong": "#110C0A",
+    "cardStrong": "#332721",
+    "borderStrong": "#F39D4640",
+    "cardBorderStrong": "#F39D4658"
+  },
+  "syntax": {
+    "comment": "#B39A8F",
+    "punctuation": "#CEBCB3",
+    "property": "#F7BC82",
+    "deleted": "#F57A73",
+    "inserted": "#8FD09B",
+    "tag": "#F07B68",
+    "constant": "#E8B7E8",
+    "number": "#F7C96B",
+    "string": "#A8D8A2",
+    "attrName": "#F7C96B",
+    "builtin": "#8FC0D9",
+    "operator": "#CEBCB3",
+    "variable": "#F5EEE8",
+    "attrValue": "#A8D8A2",
+    "keyword": "#F07B68",
+    "function": "#FFB463",
+    "className": "#F7C96B",
+    "regex": "#F39D46"
+  },
+  "wallpapers": {
+    "home": { "src": "assets/blade-foundry-home.webp", "rendering": "auto", "opacity": 1 },
+    "chat": { "src": "assets/blade-foundry-chat.webp", "rendering": "auto", "opacity": 0.72 },
+    "chatColumn": { "src": "assets/blade-foundry-column.svg", "rendering": "auto", "opacity": 0.94 }
+  }
+}
